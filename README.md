@@ -15,6 +15,11 @@ Stay secure without breaking the bank! This repository curates a list of exclusi
 - [Contributing](#contributing)
 
 ## Courses & Training
+- **pwn.guide:** Learn ethical hacking with 150+ tutorials & certification training.
+  - **Link:** [pwn.guide](https://pwn.guide)
+  - **50% Discount Code:** BLKFRI20
+  - **End Date:** December 5, 2025
+
 - **LetsDefend:** Blue Team Cybersecurity Training
   - **Link:** [letsdefend.io](https://letsdefend.io)
   - **50% Discount Code:** BLCKFRDY
